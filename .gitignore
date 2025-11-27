@@ -1,0 +1,104 @@
+## Ignore Visual Studio temporary files, build results, cache ##
+###############################
+# User-specific files
+###############################
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+###############################
+# Build results
+###############################
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+[Aa]rtifacts/
+
+###############################
+# .NET Core
+###############################
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Auto-generated files
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+###############################
+# VS Code files
+###############################
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+###############################
+# Publish Output
+###############################
+/publish/
+/dist/
+/tmp/
+
+###############################
+# logs
+###############################
+*.log
+logs/
+
+###############################
+# Environment & Secrets
+###############################
+appsettings.*.json
+!appsettings.json              # allow default settings
+*.env
+.env.local
+.env.development
+.env.production
+
+###############################
+# Database files
+###############################
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+
+###############################
+# Rider / ReSharper
+###############################
+.idea/
+*.sln.iml
+
+###############################
+# AutoMapper Build Cache
+###############################
+*.map
+
+###############################
+# Node (if using SPA inside root)
+###############################
+node_modules/
+npm-debug.log
+yarn-error.log
+
+###############################
+# JWT Keys / Security Keys (IMPORTANT)
+###############################
+*.key
+*.pem
+*.pfx
+
+###############################
+# Docker
+###############################
+*.pid
+docker-compose.override.yml
